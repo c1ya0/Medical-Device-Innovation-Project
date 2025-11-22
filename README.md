@@ -320,29 +320,9 @@ Currently, PDF reports can be manually downloaded and imported into EMR. Future 
 
 ---
 
-## 📝 Version History
-
-### v2.0 (Current Version)
-- Integrated Clinical Decision Support and ePRO modes
-- Optimized UI/UX design
-- Added multi-dimensional risk radar chart
-- Support for PDF report generation
-
-### v1.0
-- Basic risk assessment functionality
-- HTML prototype version
-
----
-
-## 👥 Development Team
-
-This project is developed by a clinical research team, integrating expertise from radiation oncology, genomics, and information engineering.
-
----
-
 ## 📄 License Information
 
-This project is for research purposes. Please comply with relevant regulations and ethical guidelines.
+This project is for education & research purposes. Please comply with relevant regulations and ethical guidelines.
 
 ---
 
